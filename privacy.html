@@ -1,0 +1,42 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8">
+<title>Política de Privacidade — GitHub Read (RO)</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<body style="max-width:860px;margin:40px auto;font:16px/1.5 system-ui">
+<h1>Política de Privacidade — GitHub Read (RO)</h1>
+<p>Esta política descreve como a Action “GitHub Read (RO)” do meu GPT utiliza dados.</p>
+
+<h2>O que a Action faz</h2>
+<ul>
+  <li>Consulta a API pública do GitHub para <b>ler</b> listas de arquivos, árvores e READMEs de repositórios.</li>
+  <li>Opcionalmente, usa um <b>token de acesso pessoal (PAT)</b> do próprio usuário para acessar repositórios privados, somente leitura.</li>
+</ul>
+
+<h2>Quais dados são processados</h2>
+<ul>
+  <li>Prompts do usuário e respostas retornadas pelo GitHub (nomes de arquivos, paths, trechos de conteúdo).</li>
+  <li>Se o usuário fornecer PAT, ele é usado <b>apenas</b> para autenticar chamadas read-only.</li>
+</ul>
+
+<h2>Armazenamento e retenção</h2>
+<ul>
+  <li>Não há armazenamento próprio do operador desta Action. Os dados trafegam entre o GPT e a API do GitHub para compor a resposta.</li>
+  <li>O conteúdo pode permanecer no <b>histórico da conversa</b> do serviço de chat utilizado.</li>
+</ul>
+
+<h2>Compartilhamento</h2>
+<ul>
+  <li>Não vendemos ou compartilhamos dados com terceiros. As chamadas são feitas apenas para a API do GitHub.</li>
+</ul>
+
+<h2>Segurança</h2>
+<ul>
+  <li>Recomendamos o uso de <b>Fine-grained PAT</b> com escopo mínimo (Repository contents: read-only).</li>
+</ul>
+
+<h2>Direitos do usuário</h2>
+<p>Você pode encerrar o uso a qualquer momento e revogar o token no GitHub em
+<em>Settings → Developer settings → Fine-grained tokens</em>.</p>
+
+<h2>Contato</h2>
+<p>Para questões de privacidade: <a href="mailto:SEU_EMAIL_AQUI">SEU_EMAIL_AQUI</a></p>
+</body></html>
